@@ -4,3 +4,26 @@ __pycache__/
 .venv/
 outputs/
 cache/
+
+# Experiment results / checkpoints / logs / data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+logs/
+runs/
+data/
+datasets/
+*.log
+
+# Working session reports and audit diagnostics (not core code)
+BASELINE_SCAN.md
+CREDENTIAL_ENVIRONMENT_FIX_REPORT.md
+GROUP_WEIGHTED_LOSS_ABLATION_REVIEW.md
+IMPLEMENTATION_REPORT.md
+LOSS_CONSISTENCY_AUDIT.md
+PROPAGATION_FN_DIAGNOSTIC.md
+SESSION_RECOVERY_STATUS.md
+SMOKE_PROTOCOL.md
+SOCIOLOGY_AUTH_TRANSPORT_RECONCILIATION.md
+SOCIOLOGY_COMPLETION_RESULT.md

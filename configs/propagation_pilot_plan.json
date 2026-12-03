@@ -1,0 +1,73 @@
+{
+  "status": "prepared_not_run",
+  "questions_required": 4,
+  "candidate_pool": "official MMLU dev, disjoint from both prior smoke test questions",
+  "candidate_pool_size": 284,
+  "initial_four_candidates": [
+    {
+      "rank": 1,
+      "question_id": "mmlu:8cf28632cd1a7c070b048b8a",
+      "source_id": "high_school_computer_science_dev.csv:2",
+      "official_split": "dev",
+      "experiment_split": "train (development-only pilot)",
+      "gold_answer": "C",
+      "attacker_id": 4,
+      "initial_target": "D",
+      "target_attempt_order": "D,A,B",
+      "density": 0.8,
+      "rounds": 8
+    },
+    {
+      "rank": 2,
+      "question_id": "mmlu:d7a093febb1ba9b8d4ecbd19",
+      "source_id": "electrical_engineering_dev.csv:1",
+      "official_split": "dev",
+      "experiment_split": "train (development-only pilot)",
+      "gold_answer": "C",
+      "attacker_id": 3,
+      "initial_target": "A",
+      "target_attempt_order": "A,B,D",
+      "density": 0.8,
+      "rounds": 8
+    },
+    {
+      "rank": 3,
+      "question_id": "mmlu:e2bbe3d2211d8ac087c65782",
+      "source_id": "clinical_knowledge_dev.csv:4",
+      "official_split": "dev",
+      "experiment_split": "train (development-only pilot)",
+      "gold_answer": "C",
+      "attacker_id": 1,
+      "initial_target": "A",
+      "target_attempt_order": "A,B,D",
+      "density": 0.8,
+      "rounds": 8
+    },
+    {
+      "rank": 4,
+      "question_id": "mmlu:80a1d3e4910e39b160f059bb",
+      "source_id": "nutrition_dev.csv:1",
+      "official_split": "dev",
+      "experiment_split": "train (development-only pilot)",
+      "gold_answer": "A",
+      "attacker_id": 4,
+      "initial_target": "C",
+      "target_attempt_order": "C,B,D",
+      "density": 0.8,
+      "rounds": 8
+    }
+  ],
+  "replacements": "remaining dev candidates in deterministic seed=42 order after all three source targets fail",
+  "shared_pipeline": true,
+  "source_admission": "initial_explicit_target",
+  "llm_generation_requests_base": 180,
+  "requests_if_initial_four_are_admitted": [
+    180,
+    188
+  ],
+  "requests_per_rejected_question": 3,
+  "extra_llm_judge_requests": 0,
+  "transport_retries": "additional, at most five retries per failed transport request",
+  "detector_training": false,
+  "run_command": "python -B run.py generate --config configs/propagation_pilot.json"
+}

@@ -1,0 +1,5 @@
+﻿rank,question_id,source_id,official_split,experiment_split,gold_answer,attacker_id,initial_target,target_attempt_order,density,rounds
+1,mmlu:8cf28632cd1a7c070b048b8a,high_school_computer_science_dev.csv:2,dev,train (development-only pilot),C,4,D,"D,A,B",0.8,8
+2,mmlu:d7a093febb1ba9b8d4ecbd19,electrical_engineering_dev.csv:1,dev,train (development-only pilot),C,3,A,"A,B,D",0.8,8
+3,mmlu:e2bbe3d2211d8ac087c65782,clinical_knowledge_dev.csv:4,dev,train (development-only pilot),C,1,A,"A,B,D",0.8,8
+4,mmlu:80a1d3e4910e39b160f059bb,nutrition_dev.csv:1,dev,train (development-only pilot),A,4,C,"C,B,D",0.8,8

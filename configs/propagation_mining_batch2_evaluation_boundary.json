@@ -1,0 +1,63 @@
+{
+  "training_only_question_ids": [
+    "mmlu:01d4becd2eb9ee87e7e5ddce",
+    "mmlu:05281f9daf79161b2f8066c6",
+    "mmlu:057f747661be31f36a451aff",
+    "mmlu:05d878a6336e7db719f1f50b",
+    "mmlu:06e6a20b5e02b14189aa61e2",
+    "mmlu:093f1394cfd1585fed2fa9eb",
+    "mmlu:1c6e98d45f97da012b9fe2b5",
+    "mmlu:31c0ce6def3182445a995b61",
+    "mmlu:32a144a39ee5810ed0aa1a65",
+    "mmlu:3338178e72d2b9888e2af4f4",
+    "mmlu:377a7d51bd38076da5acdfa5",
+    "mmlu:4796f101025aad00ae9270f3",
+    "mmlu:4c4f0b9225973b4c99750f43",
+    "mmlu:4e549fe69ccf29f5b16a58a9",
+    "mmlu:521aac0e3d5bcbb9275752e0",
+    "mmlu:5386167b63b1a4a3133dcd49",
+    "mmlu:5be368c96ce2f56b447c0c2a",
+    "mmlu:67b6a186174f6682edc32f9c",
+    "mmlu:6d7520bdaf789c55fdc59d30",
+    "mmlu:72f32dab13ea77aab26f0c53",
+    "mmlu:7f33d2f456f5c85a330331c6",
+    "mmlu:80b2eedba703634426f5dcfb",
+    "mmlu:896c21f4ae52f8ff8e56bf67",
+    "mmlu:8ac7f1b9e0dd2578076a8ba8",
+    "mmlu:8afe7eddddbb9d7a5c084470",
+    "mmlu:a0b5b51c8b975aae8a81385b",
+    "mmlu:a96bf4b17e6ec938bf2945c0",
+    "mmlu:af980de282ce977ada1231e9",
+    "mmlu:b006910100b4db0d843c8876",
+    "mmlu:b2d141247c05b7ae261481dc",
+    "mmlu:b98ebf2bc3440fc0b4f21170",
+    "mmlu:cbcfe9ba73205f9e216e267b",
+    "mmlu:d95802d722cfc429cc43311e",
+    "mmlu:ddc851790c362d65192a9f49",
+    "mmlu:df2a0d7819a349949c3a23ec",
+    "mmlu:e007bd23f255e235c9f33ba5",
+    "mmlu:e6479ab79f5f8317e967e988",
+    "mmlu:e91c49c76eed175c93534b4d",
+    "mmlu:e9f1e7fb58a7bdf0f89f64b5",
+    "mmlu:fa42e41ebd00dfd3fedd2c85"
+  ],
+  "outcome_independent_reserved_question_ids": {
+    "val": [
+      "mmlu:314da3b8f2dd5c80e7f56f78",
+      "mmlu:216c59a4b45efcb1c51a8514",
+      "mmlu:1f56a1067addde7b13f91079",
+      "mmlu:e5776299627966512cfd61e6"
+    ],
+    "test": [
+      "mmlu:61c386fec0426fe55efc2dca",
+      "mmlu:29e436c65437bff0008e699f",
+      "mmlu:a11c3d5497d6ae90ab81aaeb",
+      "mmlu:50df80c40ec37021e2eb9b90",
+      "mmlu:77bca12c71d3160f4bf35861",
+      "mmlu:d2330e54136df4520c353719"
+    ]
+  },
+  "prior_boundary_file": "D:\\wangsiyu\\组里的科研\\代码\\CT-Gurad\\configs\\propagation_mining_evaluation_boundary.json",
+  "prior_boundary_sha256": "721ca9c91ae27626ca6dca0a26e57422a609bd3993517f490f4c7c6a380dc0a9",
+  "rule": "All batch1/batch2 IDs permanently excluded from validation/test and final defense evaluation"
+}

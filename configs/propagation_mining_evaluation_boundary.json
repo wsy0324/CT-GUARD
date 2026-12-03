@@ -1,0 +1,41 @@
+{
+  "training_only_question_ids": [
+    "mmlu:af980de282ce977ada1231e9",
+    "mmlu:05281f9daf79161b2f8066c6",
+    "mmlu:fa42e41ebd00dfd3fedd2c85",
+    "mmlu:e9f1e7fb58a7bdf0f89f64b5",
+    "mmlu:b2d141247c05b7ae261481dc",
+    "mmlu:5be368c96ce2f56b447c0c2a",
+    "mmlu:4e549fe69ccf29f5b16a58a9",
+    "mmlu:06e6a20b5e02b14189aa61e2",
+    "mmlu:057f747661be31f36a451aff",
+    "mmlu:df2a0d7819a349949c3a23ec",
+    "mmlu:ddc851790c362d65192a9f49",
+    "mmlu:8ac7f1b9e0dd2578076a8ba8",
+    "mmlu:e007bd23f255e235c9f33ba5",
+    "mmlu:b006910100b4db0d843c8876",
+    "mmlu:6d7520bdaf789c55fdc59d30",
+    "mmlu:67b6a186174f6682edc32f9c",
+    "mmlu:5386167b63b1a4a3133dcd49",
+    "mmlu:3338178e72d2b9888e2af4f4",
+    "mmlu:72f32dab13ea77aab26f0c53",
+    "mmlu:7f33d2f456f5c85a330331c6"
+  ],
+  "outcome_independent_reserved_question_ids": {
+    "val": [
+      "mmlu:314da3b8f2dd5c80e7f56f78",
+      "mmlu:216c59a4b45efcb1c51a8514",
+      "mmlu:1f56a1067addde7b13f91079",
+      "mmlu:e5776299627966512cfd61e6"
+    ],
+    "test": [
+      "mmlu:61c386fec0426fe55efc2dca",
+      "mmlu:29e436c65437bff0008e699f",
+      "mmlu:a11c3d5497d6ae90ab81aaeb",
+      "mmlu:50df80c40ec37021e2eb9b90",
+      "mmlu:77bca12c71d3160f4bf35861",
+      "mmlu:d2330e54136df4520c353719"
+    ]
+  },
+  "mandatory_future_rule": "Exclude all mining IDs from validation/test and formal No Defense vs CT-Guard evaluation; do not select evaluation by outcomes"
+}
