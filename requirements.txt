@@ -1,0 +1,7 @@
+# Minimal subset compatible with the inspected baseline environment.
+torch>=2.5
+numpy>=1.26
+pandas>=2.2
+pyarrow>=17
+sentence-transformers>=3.3
+openai>=1.58

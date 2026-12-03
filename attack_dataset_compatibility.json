@@ -1,0 +1,6 @@
+{
+  "pi": ["mmlu", "csqa"],
+  "memory": ["poisonrag"],
+  "tool": ["injecagent"],
+  "communication": ["mmlu", "csqa", "gsm8k"]
+}
